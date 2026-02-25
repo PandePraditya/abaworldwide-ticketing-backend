@@ -164,7 +164,7 @@ Can:
 | GET    | /api/tickets              | Get tickets       |
 | POST   | /api/tickets              | Create ticket     |
 | GET    | /api/tickets/{code}       | Get ticket detail |
-| POST   | /api/tickets/{code}/reply | Reply to ticket   |
+| POST   | /api/ticket-reply/{code}  | Reply to ticket   |
 
 ---
 
@@ -181,16 +181,6 @@ app/
  database/
  ├── factories/
  ├── seeders/
-```
-
----
-
-## Testing
-
-Run tests:
-
-```bash
-php artisan test
 ```
 
 ---
