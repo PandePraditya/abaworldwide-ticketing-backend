@@ -47,7 +47,7 @@ This project follows professional Laravel best practices including Policies, API
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/pandepraditya/ticketing-abaworldwide-backend.git
+git clone https://github.com/PandePraditya/ticketing-abaworldwide-backend.git
 cd ticketing-abaworldwide-backend
 ```
 
