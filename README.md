@@ -203,9 +203,3 @@ This project was built for:
 * Portfolio demonstration
 * Learning professional Laravel architecture
 * Demonstrating secure API development
-
----
-
-## License
-
-This project is open‑source and available for educational purposes.
